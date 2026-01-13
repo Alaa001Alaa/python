@@ -1,0 +1,2 @@
+print ("alaa")
+input ("cin")
